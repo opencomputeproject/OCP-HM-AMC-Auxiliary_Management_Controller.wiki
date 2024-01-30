@@ -1,0 +1,38 @@
+==Welcome==
+
+:Welcome to the OCP '''SMC''' workstream. This is a workstream of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
+
+:'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions please contact OCP.
+
+==Workstream Overview==
+
+This workstream will update the Satellite Management Controller (SMC) specification.
+The Revision 1.0 is available on the [https://www.opencompute.org/contributions?query=satellite OCP Contribution database]
+
+The workstream will create addition revisions.
+
+===Problem Statement===
+
+(To be completed)
+
+==Workstream Leadership==
+
+:- [mailto:chadyoshikawa@google.com Chad Yoshikawa]
+
+==Get Involved==
+
+- Subscribe to the [https://ocp-all.groups.io/g/OCP-SMC SMC mail-list] 
+
+- The meetings are posted on the [https://www.opencompute.org/projects/hardware-management HW Mgmt Project calendar]
+
+==Documents==
+
+===Contributed===
+- [https://www.opencompute.org/documents/smc-specification-1-0-final-pdf-1 SMC Specification R1.0 V1.0]
+
+===Drafts===
+
+==Presentations==
+
+
+==Past Meeting Recordings==
