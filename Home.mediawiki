@@ -18,7 +18,7 @@ The workstream will create addition revisions.
 
 ==Workstream Leadership==
 
-:* [mailto:chadyoshikawa@google.com Chad Yoshikawa]
+:* [mailto:vlad.sahnovich@ocproject.net Vlad Sahnovich]
 
 ==Get Involved==
 
@@ -39,5 +39,10 @@ The workstream will create addition revisions.
 
 ==Past Meeting Recordings==
 
+* [https://www.youtube.com/watch?v=jxdJxQ4NNoM Jun 20, 2024]
+* [https://www.youtube.com/watch?v=6U0Yu2UV-Cw Jun 06, 2024]
+* [https://www.youtube.com/watch?v=KHz1aJSk-d4 Apr 25, 2024]
+* [https://www.youtube.com/watch?v=F9I61aPSrbQ Mar 21, 2024]
+* [https://www.youtube.com/watch?v=w_NTuF1cTHw Feb 15, 2024]
 * [https://www.youtube.com/watch?v=DSMhwPSnlEU Feb 1, 2024]
 * [https://www.youtube.com/watch?v=HFXGK3okCVI Jan 18, 2024]
