@@ -6,14 +6,9 @@ Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a
 
 ## Workstream Overview
 
-This workstream will update the Auxiliary Management Controller (AMC) specification.
-
-The Revision 1.0 is available on the [OCP Contribution database](https://www.opencompute.org/contributions?query=satellite)
-
-The workstream will create addition revisions.
+This workstream develops the Auxiliary Management Controller (AMC) specification and reviews AMC Design specifications.
 
 ## Workstream Leadership
-
 * Vlad Sahnovich (vlad.sahnovich@ocproject.net)
 
 # Get Involved
