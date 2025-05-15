@@ -4,7 +4,7 @@ Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a
 
 *Disclaimer*: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions, please contact OCP.
 
-# Workstream Overview
+## Workstream Overview
 
 This workstream will update the Auxiliary Management Controller (AMC) specification.
 
@@ -12,11 +12,9 @@ The Revision 1.0 is available on the [OCP Contribution database](https://www.ope
 
 The workstream will create addition revisions.
 
+## Workstream Leadership
 
-
-# Workstream Leadership
-
-:* [Vlad Sahnovich][mailto:vlad.sahnovich@ocproject.net)
+* [Vlad Sahnovich][mailto:vlad.sahnovich@ocproject.net)
 
 # Get Involved
 
@@ -25,15 +23,14 @@ The workstream will create addition revisions.
 
 # Documents
 
-# Contribution
+## Contribution
 
 * [SMC Specification R1.0 V1.0](https://www.opencompute.org/documents/smc-specification-1-0-final-pdf-1)
 * [Ersa - An AMC Design Specification](https://www.opencompute.org/contributions?contributions%5Bquery%5D=ersa)
 
-===Drafts===
+## Drafts
 
-
-==Presentations==
+## Presentations
 * AMS - Auxiliary Management Controller (OCP Global Summit 2024] - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 ==Past Meeting Recordings==
