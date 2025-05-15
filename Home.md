@@ -31,7 +31,7 @@ The workstream will create addition revisions.
 ## Drafts
 
 ## Presentations
-* OCP Global Summit 2024 "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
+* OCP Global Summit 2024 session - "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 # Past Meeting Recordings
 * May 04, 2025 - [Recording](https://drive.google.com/file/d/1yVPTfKAoVNwIa81xznF2JTcAXP_M5BY9)
