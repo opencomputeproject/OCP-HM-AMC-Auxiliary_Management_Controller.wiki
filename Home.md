@@ -1,41 +1,40 @@
-==Welcome==
+# Welcome
 
-:Welcome to the OCP '''AMC''' workstream. This is a workstream of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
+Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a workstream of the [Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
 
-:'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions please contact OCP.
+*Disclaimer*: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions, please contact OCP.
 
-==Workstream Overview==
+# Workstream Overview
 
 This workstream will update the Auxiliary Management Controller (AMC) specification.
 
-The Revision 1.0 is available on the [https://www.opencompute.org/contributions?query=satellite OCP Contribution database]
+The Revision 1.0 is available on the [OCP Contribution database](https://www.opencompute.org/contributions?query=satellite)
 
 The workstream will create addition revisions.
 
-===Problem Statement===
 
-(To be completed)
 
-==Workstream Leadership==
+# Workstream Leadership
 
-:* [mailto:vlad.sahnovich@ocproject.net Vlad Sahnovich]
+:* [Vlad Sahnovich][mailto:vlad.sahnovich@ocproject.net)
 
-==Get Involved==
+# Get Involved
 
-* Subscribe to the [https://ocp-all.groups.io/g/OCP-AMC AMC mail-list] 
-* The meetings are posted on the [https://www.opencompute.org/projects/hardware-management HW Mgmt Project calendar]
+* Subscribe to the [AMC mail-list](https://ocp-all.groups.io/g/OCP-AMC) 
+* The meetings are posted on the [HW Mgmt Project calendar](https://www.opencompute.org/projects/hardware-management)
 
-==Documents==
+# Documents
 
-===Contributed===
+# Contribution
 
-* [https://www.opencompute.org/documents/smc-specification-1-0-final-pdf-1 SMC Specification R1.0 V1.0] (will be updated soon)
+* [SMC Specification R1.0 V1.0](https://www.opencompute.org/documents/smc-specification-1-0-final-pdf-1)
+* [Ersa - An AMC Design Specification](https://www.opencompute.org/contributions?contributions%5Bquery%5D=ersa)
 
 ===Drafts===
 
 
 ==Presentations==
-
+* AMS - Auxiliary Management Controller (OCP Global Summit 2024] - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 ==Past Meeting Recordings==
 * May 04, 2025 - [Recording](https://drive.google.com/file/d/1yVPTfKAoVNwIa81xznF2JTcAXP_M5BY9)
