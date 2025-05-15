@@ -1,8 +1,8 @@
+*Disclaimer*: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions, please contact OCP.
+
 # Welcome
 
 Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a workstream of the [Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
-
-*Disclaimer*: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents can be utilized in the upcoming specification updates. If you have any questions, please contact OCP.
 
 ## Workstream Overview
 
