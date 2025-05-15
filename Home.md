@@ -14,7 +14,7 @@ The workstream will create addition revisions.
 
 ## Workstream Leadership
 
-* [Vlad Sahnovich][mailto:vlad.sahnovich@ocproject.net)
+* [Vlad Sahnovich](mailto:vlad.sahnovich@ocproject.net)
 
 # Get Involved
 
