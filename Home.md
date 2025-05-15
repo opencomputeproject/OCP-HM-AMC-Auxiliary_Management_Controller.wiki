@@ -4,12 +4,9 @@
 
 Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a workstream of the [Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
 
-## Workstream Overview
-
 This workstream develops the Auxiliary Management Controller (AMC) specification and reviews AMC Design specifications.
 
-## Workstream Leadership
-* Vlad Sahnovich (vlad.sahnovich@ocproject.net)
+Workstream chair - Vlad Sahnovich (vlad.sahnovich@ocproject.net)
 
 # Get Involved
 
