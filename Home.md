@@ -11,7 +11,7 @@ Workstream chair - Vlad Sahnovich (vlad.sahnovich@ocproject.net)
 # Get Involved
 
 * Subscribe to the [AMC mail-list](https://ocp-all.groups.io/g/OCP-AMC) 
-* The meetings are posted on the [HW Mgmt Project calendar](https://www.opencompute.org/projects/hardware-management)
+* The AMC meetings are held on the first Monday of the month at 2:30 PM PST/PDT.  The meetings are posted on the [HW Mgmt Project calendar](https://www.opencompute.org/projects/hardware-management)
 
 # Documents
 
@@ -26,6 +26,7 @@ Workstream chair - Vlad Sahnovich (vlad.sahnovich@ocproject.net)
 * OCP Global Summit 2024 session - "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 # Past Meeting Recordings
+* Jun 05, 2025 - no meeting
 * May 04, 2025 - [Recording](https://drive.google.com/file/d/1yVPTfKAoVNwIa81xznF2JTcAXP_M5BY9)
 * Apr 03, 2025 - [Recording](https://drive.google.com/file/d/18VY_MeSSZHWAS6z1vC51-Yh_vd0liu7T)
 * Mar 04, 2025 - [Recording](https://drive.google.com/file/d/1ILAQZC5-z2n0eiArDTdj30Ap9mZ26Lwr)
