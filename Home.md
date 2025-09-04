@@ -6,26 +6,36 @@ Welcome to the OCP *Auxiliary Management Controller (AMC)* workstream. This is a
 
 This workstream develops the Auxiliary Management Controller (AMC) specification and reviews AMC Design specifications.
 
-Workstream chair - Vlad Sahnovich (vlad.sahnovich@ocproject.net)
+Workstream chair - (open)
 
 # Get Involved
 
 * Subscribe to the [AMC mail-list](https://ocp-all.groups.io/g/OCP-AMC) 
-* The AMC meetings are held on the first Monday of the month at 2:30 PM PST/PDT.  The meetings are posted on the [HW Mgmt Project calendar](https://www.opencompute.org/projects/hardware-management)
+* The AMC meetings are held on the first Monday of the month at 2:30 PM PST/PDT.
+    * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-AMC/calendar)
+    * The meeting will be held on an ad-hoc basis as topics are requested
 
-# Documents
+# Collateral
 
-## Contribution
+## Specification
 
 * [SMC Specification R1.0 V1.0](https://www.opencompute.org/documents/smc-specification-1-0-final-pdf-1)
+
+## Hardware Design contribution
 * [Ersa - An AMC Design Specification](https://www.opencompute.org/contributions?contributions%5Bquery%5D=ersa)
 
-## Drafts
+## Software/Firmware contribution
+
+* AMC implementation
+    * [Framework](https://github.com/google/smc-common) (tested on a AST1030 and a AST1035 microcontrollers with Aspeed Zephyr RTOS fork of Zephyr kernel 2.6)
+    * [Example on how to use the framework](https://github.com/google/smc-hello-world)
+    * [Test Tool to communicate with the RDE device](https://github.com/google/rde-tester)
 
 ## Presentations
 * OCP Global Summit 2024 session - "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 # Past Meeting Recordings
+* Sept 4, 2025 - no meeting
 * Aug 07, 2025 - no meeting
 * Jul 03, 2025 - [Recording](https://drive.google.com/file/d/1ijNosLqU6QEWSGAOugmmSlX5uDFVYluZ)
 * Jun 05, 2025 - no meeting
