@@ -11,7 +11,7 @@ Workstream chair - (open)
 # Get Involved
 
 * Subscribe to the [AMC mail-list](https://ocp-all.groups.io/g/OCP-AMC) 
-* The AMC meetings are held on the first Monday of the month at 2:30 PM PST/PDT.
+* The AMC meetings are held on the first Thursday of the month at 2:30 PM PST/PDT.
     * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-AMC/calendar)
     * The meeting will be held on an ad-hoc basis as topics are requested
 
