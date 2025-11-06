@@ -13,7 +13,7 @@ Workstream chair - (open)
 * Subscribe to the [AMC mail-list](https://ocp-all.groups.io/g/OCP-AMC) 
 * The AMC meetings are held on the first Thursday of the month at 2:30 PM PST/PDT.
     * [Meeting Calendar](https://ocp-all.groups.io/g/OCP-AMC/calendar)
-    * Since there is no workstream chair, the meeting will be held on an **ad-hoc basis** when 
+    * **Since there is no workstream chair, the meeting will be held on an ad-hoc basis** when 
        * Topic requests are sent to the HW Mgmt Project chairs
        * There are open GitHub issues or pull requests
 
@@ -37,6 +37,7 @@ Workstream chair - (open)
 * OCP Global Summit 2024 session - "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 # Past Meeting Recordings
+* Nov 06, 2025 - no meeting
 * Oct 02, 2025 - no meeting
 * Sep 04, 2025 - no meeting
 * Aug 07, 2025 - no meeting
