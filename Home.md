@@ -16,6 +16,7 @@ Workstream chair - (open)
     * **Since there is no workstream chair, the meeting will be held on an ad-hoc basis** when 
        * Topic requests are sent to the HW Mgmt Project chairs
        * There are open GitHub issues or pull requests
+    * [Agenda](https://docs.google.com/document/d/15BhtGmqZjod8BN6tKGhkdmAVDm335CU26IfJx4X5u8o)
 
 # Collateral
 
