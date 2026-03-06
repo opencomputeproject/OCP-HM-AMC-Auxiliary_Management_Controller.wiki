@@ -38,6 +38,7 @@ Workstream chair - (open)
 * OCP Global Summit 2024 session - "Auxiliary Management Controller (AMS)" - [Video](https://www.youtube.com/watch?v=BTzGQqRHtQI), [Slides](https://drive.google.com/file/d/1ZVyL251MsllNdlKiKSXv1fDS4Bdw-Gy9/view)
 
 # Past Meeting Recordings
+* Mar 05, 2026 - [Recording](https://drive.google.com/file/d/1ATuMXRMeEtk8yo3b_JbGF7D7aNeGKb9Y)
 * Feb 05, 2026 - no meeting
 * Jan 01, 2026 - no meeting (Happy New Year!)
 * Dec 04, 2025 - [Recording](https://drive.google.com/file/d/172kxnxOuKtP8RE1a5J-NVyUdJ1Zm0A6m)
